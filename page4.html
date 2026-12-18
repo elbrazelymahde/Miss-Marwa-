@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>صفحة الطالب - Miss Marwa</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cairo:wght@700;900&family=Amiri:wght@700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;background:linear-gradient(180deg,#071525 0%,#0c2a4a 60%,#071525 100%);font-family:'Cairo',Tahoma;color:white;padding:20px;text-align:center}
+.box{width:100%;max-width:560px;margin:auto}
+.student-name-top{text-align:right;font-family:'Amiri',serif;font-size:26px;font-weight:700;background:linear-gradient(90deg,#00FF88,#00FFCC,#A8FF78);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
+.student-name-top span{font-family:'Cairo';font-size:13px;color:#8cb4cc;-webkit-text-fill-color:#8cb4cc}
+.crown{font-size:45px}
+.title{font-family:'Cinzel Decorative',serif;font-size:34px;font-weight:900;line-height:1.2;background:linear-gradient(90deg,#FFD700,#FFEA8A,#FF6EC7,#20ceff,#FFD700);background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:shine 3s linear infinite}
+@keyframes shine{to{background-position:200% center}}
+.subtitle{font-family:'Cinzel Decorative',serif;font-size:16px;letter-spacing:3px;color:#20ceff;margin:6px 0 20px}
+.banner{background:linear-gradient(135deg,#FFD700,#FF6EC7);color:#071525;padding:13px;border-radius:15px;font-size:19px;font-weight:900;border:3px solid white;box-shadow:0 10px 30px rgba(255,110,199,.4);margin-bottom:20px}
+.welcome{background:#102b42;border:2px solid #20ceff;border-radius:18px;padding:18px;margin-bottom:18px}
+.welcome h2{color:#FFD700;font-size:23px}
+.welcome p{color:#8cb4cc;font-size:14px;margin-top:5px}
+.main-squares{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:18px}
+.main-card{background:#102b42;border-radius:18px;padding:22px 10px;cursor:pointer}
+.main-card h2{font-size:19px}
+.main-card p{color:#8cb4cc;font-size:12px;margin-top:4px}
+.main-card.lectures{border:2px solid #20ceff}
+.main-card.lectures h2{color:#20ceff}
+.main-card.live{border:2px solid #FF3B30}
+.main-card.live h2{color:#FF3B30}
+.main-card.pdf{border:2px solid #FFD700;grid-column:span 2}
+.main-card.pdf h2{color:#FFD700}
+.cards{display:flex;flex-direction:column;gap:16px}
+.card{background:#102b42;border:2px solid #20ceff;border-radius:18px;padding:18px;display:flex;justify-content:space-between;align-items:center}
+.card b{font-size:20px;color:#20ceff}
+.card span{font-size:18px;font-weight:700}
+.card.gold{border-color:#FFD700}
+.card.gold b{color:#FFD700}
+.card.pink{border-color:#FF6EC7}
+.card.pink b{color:#FF6EC7}
+.note{background:#FFF3CD;color:#333;border:2px solid #FFD700;border-radius:18px;padding:18px;text-align:right;font-size:17px;font-weight:700}
+.miss-number{background:#102b42;border:2px solid #FF6EC7;border-radius:18px;padding:16px;margin-top:18px}
+.miss-number h3{color:#FF6EC7;font-size:18px}
+.miss-number a{color:#20ceff;font-size:24px;font-weight:900;text-decoration:none;direction:ltr;display:block;margin-top:5px}
+.extra{display:flex;flex-direction:column;gap:16px;margin-top:16px}
+.extra-card{background:#102b42;border-radius:18px;padding:20px;cursor:pointer}
+.extra-card.whats{border:2px solid #25D366}
+.extra-card.whats h2{color:#25D366}
+.extra-card.donate{border:2px solid #FFD700}
+.extra-card.donate h2{color:#FFD700}
+.extra-card p{color:#8cb4cc;font-size:14px}
+button{width:100%;padding:14px;border:0;border-radius:12px;font-size:18px;font-weight:900;font-family:'Cairo';cursor:pointer;color:white}
+.back{background:#a52b40;margin-top:18px}
+.footer{margin-top:15px;color:#8cb4cc;font-size:12px}
+</style>
+</head>
+<body>
+<div class="box">
+<div class="student-name-top" id="studentTopName">أحمد علي <span>• طالب</span></div>
+<div class="crown">👑</div>
+<div class="title">Queen Of English<br>Miss Marwa</div>
+<div class="subtitle">✦ MISS MARWA ✦</div>
+<div class="banner" id="centerBanner">مرحباً بك</div>
+<div class="welcome"><h2 id="welcomeName">أهلاً بيك</h2><p id="welcomeInfo"></p></div>
+<div class="main-squares">
+<div class="main-card lectures" onclick="window.location.href='page5.html'"><div style="font-size:38px">🎥</div><h2>المحاضرات المتاحة</h2><p>شاهد محاضراتك المسجلة</p></div>
+<div class="main-card live" onclick="window.location.href='page6.html'"><div style="font-size:38px">🔴</div><h2>اللايفات</h2><p>ادخل اللايف المباشر</p></div>
+<div class="main-card pdf" onclick="window.location.href='page7.html'"><div style="font-size:38px">📄</div><h2>أوراق الـ PDF</h2><p>حمل ملازم و أوراق الشرح و الواجب</p></div>
+</div>
+<div class="cards">
+<div class="card"><span>📅 الحضور Attendance</span><b id="att">-</b></div>
+<div class="card gold"><span>📖 تسميع الكلمات Vocab</span><b id="vocab">-</b></div>
+<div class="card pink"><span>📝 الامتحان Exam</span><b id="exam">-</b></div>
+</div>
+<div class="note" style="margin-top:16px">💬 ملاحظة ميس مروه:<br><span id="note">-</span></div>
+<div class="miss-number"><h3>📞 رقم ميس مروه للتواصل</h3><a href="tel:+201555732500">01555 732 500</a><button onclick="window.open('https://wa.me/201555732500','_blank')" style="background:#25D366;margin-top:10px">💬 واتساب ميس مروه</button></div>
+<div class="extra">
+<div class="extra-card whats" onclick="window.open('https://chat.whatsapp.com/XXXXXXX','_blank')"><h2>💬 الانضمام لجروب واتساب</h2><p>لحل مشاكل المنصة والاستفسارات</p></div>
+<div class="extra-card donate" onclick="alert('للتبرع: فودافون كاش على رقم ميس مروه 01555732500')"><h2>❤️ التبرعات لدعم المنصة</h2><p>ساهم في تطوير منصة ميس مروه</p></div>
+</div>
+<button class="back" onclick="window.location.href='page1.html'">خروج ⬅</button>
+<div class="footer">MAHDE SECURITY © 2026 | منصة ميس مروه</div>
+</div>
+<script>
+const STUDENTS={"101":{name:"أحمد علي",att:"12/13",vocab:"9/10",exam:"18/20",note:"ممتاز، استمر يا بطل"},"102":{name:"سارة محمد",att:"13/13",vocab:"10/10",exam:"20/20",note:"ممتازة جداً"},"201":{name:"يوسف خالد",att:"10/13",vocab:"7/10",exam:"15/20",note:"محتاج يركز في الكلمات"}};
+let code=localStorage.getItem("code")||"101", center=localStorage.getItem("center")||"", stage=localStorage.getItem("stage")||"", grade=localStorage.getItem("grade")||"";
+let s=STUDENTS[code]||STUDENTS["101"];
+document.getElementById('centerBanner').textContent=center+" - "+stage+" - "+grade;
+document.getElementById('studentTopName').textContent=s.name+" • طالب";
+document.getElementById('welcomeName').textContent="أهلاً "+s.name;
+document.getElementById('welcomeInfo').textContent=center+" | "+stage+" | "+grade;
+document.getElementById('att').textContent=s.att;document.getElementById('vocab').textContent=s.vocab;document.getElementById('exam').textContent=s.exam;document.getElementById('note').textContent=s.note;
+</script>
+</body>
+</html>
